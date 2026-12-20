@@ -15,40 +15,23 @@ To write a Python program to check whether the given number is **even** or **odd
 a = int(input("Enter a number: "))
 
 if a % 2 == 0:
-    print("EVEN")
+    
+   print("EVEN")
+
 else:
-    print("ODD")
+    
+   print("ODD")
 ## Output
 Example1
+
 Enter a number: 10
+
 EVEN
 
 Example2
+
 Enter a number: 7
+
 ODD
 ## Result
-## **🧾 Program**
-
-```
-a = int(input("Enter a number: "))if a % 2 == 0:    print("EVEN")else:    print("ODD")
-```
-
-## **🖥️ Output**
-
-**Example 1:**
-
-```
-Enter a number: 10
-EVEN
-```
-
-**Example 2:**
-
-```
-Enter a number: 7
-ODD
-```
-
-## **✅ Result**
-
-Thus, the Python program to check whether the given number is even or odd using `if...else` statements was executed successfully.
+Thus, the Python program to check whether the given number is even or odd using if...else statements was executed successfully.
